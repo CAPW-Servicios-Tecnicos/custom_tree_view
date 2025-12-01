@@ -1,0 +1,25 @@
+<odoo>
+  <!-- Override the base ListView template -->
+  <template id="custom_list_view" inherit_id="web.ListView">
+    <xpath expr="//table" position="attributes">
+      <attribute name="class">my-custom-tree-table</attribute>
+    </xpath>
+
+    <xpath expr="//thead" position="attributes">
+      <attribute name="style">background: linear-gradient(145deg, #455a64, #263238); box-shadow: inset 2px 2px 5px rgba(0,0,0,0.3), inset -2px -2px 5px rgba(255,255,255,0.1); border-radius: 14px;</attribute>
+    </xpath>
+
+    <xpath expr="//thead/th" position="attributes">
+      <attribute name="style">padding: 16px; font-size: 15px; font-weight: 600; text-align: left; color: #ffffff;</attribute>
+    </xpath>
+
+    <xpath expr="//tbody/tr" position="attributes">
+      <attribute name="style">background: linear-gradient(145deg, #e3ecf3, #cbd8e0); box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1), -4px -4px 10px rgba(255, 255, 255, 0.6); border-radius: 12px; transition: transform 0.3s ease, box-shadow 0.3s ease;</attribute>
+    </xpath>
+
+    <xpath expr="//tbody/tr[not(@class)]" position="attributes">
+      <attribute name="onmouseover">this.style.transform='translateZ(50px) scale(1.03)';this.style.boxShadow='0 16px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.4)';</attribute>
+      <attribute name="onmouseout">this.style.transform='';this.style.boxShadow='';</attribute>
+    </xpath>
+  </template>
+</odoo>

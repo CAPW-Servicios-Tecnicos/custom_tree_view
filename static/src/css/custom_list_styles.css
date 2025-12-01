@@ -1,0 +1,85 @@
+/* static/src/css/custom_list_styles.css */
+
+/*.o_list_view .o_list_table {
+  border-collapse: separate;
+  border-spacing: 0 14px;
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.o_list_view .o_list_table thead tr {
+  background: linear-gradient(to right, #ffffff, #f0f4f8);
+  color: #333;
+  border-radius: 14px;
+  box-shadow:
+    inset 1px 1px 3px rgba(0, 0, 0, 0.05),
+    inset -1px -1px 3px rgba(255, 255, 255, 0.8);
+}
+
+.o_list_view .o_list_table thead th {
+  padding: 14px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: left;
+}
+
+.o_list_view .o_list_table thead th:first-child {
+  border-top-left-radius: 14px;
+  border-bottom-left-radius: 14px;
+}
+
+.o_list_view .o_list_table thead th:last-child {
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+}
+
+
+.o_list_view .o_list_table tbody tr {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  border-radius: 12px;
+  box-shadow:
+    4px 4px 12px rgba(0, 0, 0, 0.05),
+    -4px -4px 12px rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+}
+
+.o_list_view .o_list_table tbody tr:hover {
+  background: #eef4fa;
+  transform: translateY(-2px) scale(1.015);
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.1),
+    0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.o_list_view .o_list_table tbody td {
+  padding: 14px;
+  color: #444;
+  font-size: 13.5px;
+}
+
+.o_list_view .o_list_table tbody tr td:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.o_list_view .o_list_table tbody tr td:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+ */
+
+.list-row-hover-pop {
+    transition: transform 0.2s ease-out, box-shadow 0.2s;
+}
+
+.list-row-hover-pop:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    background-color: #fafafa;
+}
+
+.column-resizer {
+    z-index: 2;
+}
